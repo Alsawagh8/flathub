@@ -24,7 +24,7 @@ modules:
     sources:
       - type: archive
         url: https://ffmpeg.org/releases/ffmpeg-7.1.1.tar.xz
-        sha256: 733984395e0dbbe5c046abda2dc49a5544e7e0e1e2d8b1c5f98b6f93d8622b36
+        sha256: 733984395e0dbbe5c046abda2dc49a5544e7e0e1e2366bba849222ae9e3a03b1
 
   - name: ffmpeg-studio
     buildsystem: simple
@@ -41,6 +41,6 @@ modules:
       - install -Dm644 assets/io.github.Alsawagh8.FfmpegStudio.metainfo.xml /app/share/metainfo/io.github.Alsawagh8.FfmpegStudio.metainfo.xml
     sources:
       - type: archive
-        url: https://github.com/Alsawagh8/ffmpeg-studio/archive/0f4e531157e222d0ad057f20dc7fe97ade513045.tar.gz
-        sha256: ec9bfc64bfbc9ee234875bcd46c7f5c02c1af705ea4df3a4cdc6cd3f9a503473
+        url: https://github.com/Alsawagh8/ffmpeg-studio/archive/1c0907a4699893141d727c17d5f3b0099ed2ef75.tar.gz
+        sha256: 67b2673dc36ae21852dc1b96e898d7f5db8804790c1f2bfb508ded9ef44ca7ca
       - cargo-sources.json
