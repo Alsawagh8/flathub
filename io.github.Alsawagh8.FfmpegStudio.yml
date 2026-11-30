@@ -41,6 +41,6 @@ modules:
       - install -Dm644 assets/io.github.Alsawagh8.FfmpegStudio.metainfo.xml /app/share/metainfo/io.github.Alsawagh8.FfmpegStudio.metainfo.xml
     sources:
       - type: archive
-        url: https://github.com/Alsawagh8/ffmpeg-studio/archive/e07756413c86db0fb0e62b2dd2e032b100a874f7.tar.gz
-        sha256: f978c86857243cc3bd76a700b161430593e667a9d5a9378d69772eba559e3e67
+        url: https://github.com/Alsawagh8/ffmpeg-studio/archive/0f4e531157e222d0ad057f20dc7fe97ade513045.tar.gz
+        sha256: ec9bfc64bfbc9ee234875bcd46c7f5c02c1af705ea4df3a4cdc6cd3f9a503473
       - cargo-sources.json
